@@ -22,6 +22,11 @@ Proyek akhir mata kuliah **Sistem Digital Lanjut** (Kelompok 5, Program Studi Te
 | 6 | Farrel Arzaqia Mecca | `255150301111027` |
 | 7 | Kamilla Ulfa Berlian Rosyida | `255150307111082` |
 
+### Pembagian Peran & Kredit Tim
+
+- **Fristian Boas Nathaniel (Pemilik Repo):** Integrasi antarmuka Mouse PS/2 (`ps2_mouse`), pengembangan UI dan pengalaman pengguna pada tampilan SVGA 800x600 (menu pengaturan, kontrol adaptif, popup, dan animasi), integrasi sistem keseluruhan, serta penyusunan laporan akhir lengkap.
+- **Rekan Tim Kelompok 5:** Pengembangan logika dasar aturan catur (`chess_engine`) dan mesin lawan komputer Negamax Alpha-Beta (`cpu_player`), serta pengujian dan dukungan dokumentasi kelompok.
+
 ---
 
 ## 2. Fitur Utama & Arsitektur Sistem
@@ -186,3 +191,9 @@ Seluruh `15.836` net terutekan penuh (`0` galat rute; `0` Critical Warning; `0` 
 | Konfirmasi Menyerah `SW14` + Petunjuk `BTNC/BTND` | Fault Tolerance Hot-Unplug (`MOUSE: OFF`, `TANPA MOUSE`) |
 | :---: | :---: |
 | ![Demo Konfirmasi Menyerah](docs/images/demo_basys3_konfirmasi_menyerah_off.jpg) | ![Demo Fault Tolerance Mouse Off](docs/images/demo_basys3_fault_tolerance_mouse_off.jpg) |
+
+---
+
+## 7. Lisensi
+
+Proyek ini dirilis di bawah [MIT License](LICENSE).
