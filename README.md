@@ -11,7 +11,6 @@ Permainan catur dua pemain dan lawan komputer (Negamax Alpha-Beta) berbasis VHDL
 | **Clock & Video** | `100 MHz` sistem / `40 MHz` SVGA `800×600 @ 60 Hz` |
 | **Kode Sumber** | `21` RTL (`4.967` baris), `5` testbench XSim (`780` baris), `1` XDC (`72` baris / `55` pin IOB) |
 | **Laporan Akhir** | [Laporan_Proyek_Akhir_SisdigLan_Kelompok_5.pdf](docs/Laporan_Proyek_Akhir_SisdigLan_Kelompok_5.pdf) (`70` halaman) |
-| **Panduan Visual** | [DESIGN.md](DESIGN.md) |
 
 ---
 
@@ -61,7 +60,6 @@ Sistem terbagi atas dua domain clock:
 
 ```text
 .
-├── DESIGN.md                        # Standar palet WCAG AA, tipografi & diagram
 ├── LICENSE                          # MIT License
 ├── README.md
 ├── constraints/
